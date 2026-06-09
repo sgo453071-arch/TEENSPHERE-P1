@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
+import { resourcesData } from "@/lib/seed-data";
 import { 
   MessageCircle, SmilePlus, Users, Sparkles, BookOpen, 
   ShieldCheck, ArrowRight, Activity, BrainCircuit, HeartHandshake, CheckCircle2 

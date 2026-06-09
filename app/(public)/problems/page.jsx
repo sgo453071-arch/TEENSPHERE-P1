@@ -72,7 +72,7 @@ export default function ProblemsPage() {
                 transition={{ delay: 0.1 * (i % 6) }}
               >
                 <Link 
-                  href={`/problems/${problem.slug}`}
+                  href={`/problemsData/${problem.slug}`}
                   className="card-glass p-6 block h-full hover-lift group border-t border-white/10"
                 >
                   <div className="flex items-start gap-4">
